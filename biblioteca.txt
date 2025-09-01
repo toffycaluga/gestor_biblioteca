@@ -1,0 +1,4 @@
+# Formato: TIPO|titulo|autor|anio|prestado(1/0)|formato(opcional en LibroDigital)
+LIBRO|Cien años de soledad|Gabriel García Márquez|1967|0
+LIBRO|El Quijote|Miguel de Cervantes|1605|1
+LIBRO_DIGITAL|Aprendiendo Python|Mark Lutz|2013|0|PDF
